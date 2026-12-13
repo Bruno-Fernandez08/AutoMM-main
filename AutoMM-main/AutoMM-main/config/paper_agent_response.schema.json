@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "stage": {"type": "string", "enum": ["research", "draft", "review_0", "revise", "review_1"]},
+    "status": {"type": "string", "enum": ["ok", "revise", "incomplete"]},
+    "issues": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["stage", "status", "issues"]
+}

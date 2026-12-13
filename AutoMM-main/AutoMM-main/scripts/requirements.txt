@@ -1,0 +1,4 @@
+PyYAML>=6.0
+jsonschema>=4.22
+psutil>=5.9
+pypdf>=6.0

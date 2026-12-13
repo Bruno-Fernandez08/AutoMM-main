@@ -1,0 +1,8 @@
+enabled: true
+provider: dsh_headless
+executable: dsh
+profile: headless
+tools_mode: native
+timeout_seconds: 1800
+# Codex CLI 后端可改用 provider: codex_exec、executable: codex。
+sandbox: workspace-write
