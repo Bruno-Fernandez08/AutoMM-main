@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="541a1ce3-c667-44f4-b05e-8d9ef91e89f0" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/AutoMM-main.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/AutoMM-main.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/AGENTS.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/AGENTS.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/DSH_MIGRATION.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/PROJECT.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/PROJECT.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/RELEASE_PROVENANCE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/TESTING.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/TESTING.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/agents/paper-writer.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/agents/paper-writer.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm_stop.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm_stop.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm_watch.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/assets/automm_watch.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/config/paper.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/config/paper.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/config/project.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/config/project.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/data/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/deliver_docs.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/deliver_outputs.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/open_result.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/request/problem.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/request/problem.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/agent_runtime.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/agent_runtime.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/dsh_cli.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/dsh_cli.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/figure_style.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/figure_style.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/latex_omml.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/latex_omml.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/llm/dsh.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/llm/dsh.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/automm/md_docx.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/automm/md_docx.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/HARNESS_ANOMALIES.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/HARNESS_ANOMALIES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/build_paper_deliverables.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/build_paper_mathorcup.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/build_paper_mathorcup.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/build_paper_template.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/build_paper_template.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/launch_harness.ps1" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/launch_harness.ps1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/preflight_credentials.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/preflight_credentials.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/progress_watch.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/progress_watch.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/reset_workspace.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/pipeline/reset_workspace.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/scripts/run_sanity_check.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/scripts/run_sanity_check.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/skills/paper-template/SKILL.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/skills/paper-template/SKILL.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/skills/paper-writing/SKILL.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/skills/paper-writing/SKILL.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/start_automm.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/start_automm.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/templates/paper_template.md" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/templates/paper_template.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/tests/test_deliverables_export.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/tests/test_deliverables_export.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AutoMM-main/tests/test_dsh_cli.py" beforeDir="false" afterPath="$PROJECT_DIR$/AutoMM-main/tests/test_dsh_cli.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3JG4F8o239dXpQhOhUdtBoufIRp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/QiyouWu/Desktop/AutoMM-main&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="541a1ce3-c667-44f4-b05e-8d9ef91e89f0" name="更改" comment="" />
+      <created>1789273965573</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1789273965573</updated>
+      <workItem from="1789273966916" duration="102000" />
+      <workItem from="1789274916447" duration="295000" />
+      <workItem from="1789291219548" duration="737000" />
+      <workItem from="1789298405072" duration="29000" />
+      <workItem from="1789298590039" duration="11000" />
+      <workItem from="1789298615876" duration="9000" />
+      <workItem from="1789298643286" duration="21000" />
+      <workItem from="1789304467797" duration="1083000" />
+      <workItem from="1789384931471" duration="67000" />
+      <workItem from="1789385078499" duration="49000" />
+      <workItem from="1789385161109" duration="15000" />
+      <workItem from="1789462461677" duration="5000" />
+      <workItem from="1789722695121" duration="7000" />
+      <workItem from="1789873092400" duration="31000" />
+      <workItem from="1789873140518" duration="45000" />
+      <workItem from="1789873453624" duration="35000" />
+      <workItem from="1789875377989" duration="15000" />
+      <workItem from="1789875411110" duration="25000" />
+      <workItem from="1789880803673" duration="277000" />
+      <workItem from="1789881664611" duration="321000" />
+      <workItem from="1789881998267" duration="17000" />
+      <workItem from="1789896744442" duration="111000" />
+      <workItem from="1789897709696" duration="209000" />
+      <workItem from="1789899172382" duration="7000" />
+      <workItem from="1789966772094" duration="29000" />
+      <workItem from="1790047027059" duration="385000" />
+      <workItem from="1790223663958" duration="28000" />
+      <workItem from="1790606013985" duration="213000" />
+      <workItem from="1790663745746" duration="645000" />
+      <workItem from="1790666988734" duration="133000" />
+      <workItem from="1790667535065" duration="96000" />
+      <workItem from="1790667922605" duration="234000" />
+      <workItem from="1790668190062" duration="57000" />
+      <workItem from="1790685783265" duration="250000" />
+      <workItem from="1790687886174" duration="50000" />
+      <workItem from="1790751831628" duration="22000" />
+      <workItem from="1790752486308" duration="41000" />
+      <workItem from="1790831605066" duration="110000" />
+      <workItem from="1790834445510" duration="86000" />
+      <workItem from="1791168521657" duration="206000" />
+      <workItem from="1791255091833" duration="59000" />
+      <workItem from="1791255246534" duration="201000" />
+      <workItem from="1791543080465" duration="277000" />
+      <workItem from="1791543378824" duration="10000" />
+      <workItem from="1791543408721" duration="8000" />
+      <workItem from="1791543432399" duration="8000" />
+      <workItem from="1791543742264" duration="17000" />
+      <workItem from="1791543782540" duration="171000" />
+      <workItem from="1791543969957" duration="165000" />
+      <workItem from="1791544165783" duration="10000" />
+      <workItem from="1791548129214" duration="9000" />
+      <workItem from="1792481407994" duration="82000" />
+      <workItem from="1792481839641" duration="1016000" />
+      <workItem from="1792809362878" duration="612000" />
+      <workItem from="1794149405990" duration="22000" />
+      <workItem from="1794149471246" duration="21000" />
+      <workItem from="1794149555980" duration="233000" />
+      <workItem from="1794153518585" duration="24000" />
+      <workItem from="1794157818492" duration="182000" />
+      <workItem from="1794294976222" duration="40000" />
+      <workItem from="1794367171926" duration="7000" />
+      <workItem from="1794368501755" duration="88000" />
+      <workItem from="1794368663028" duration="116000" />
+      <workItem from="1794369185087" duration="100000" />
+      <workItem from="1794378391273" duration="15000" />
+      <workItem from="1794406204352" duration="11000" />
+      <workItem from="1794406368304" duration="25000" />
+      <workItem from="1794664640833" duration="58000" />
+      <workItem from="1794665763598" duration="64000" />
+      <workItem from="1797171003433" duration="28000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
